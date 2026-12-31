@@ -1,0 +1,6 @@
+node_modules/
+followupos.db
+followupos.db-shm
+followupos.db-wal
+.env
+.DS_Store
